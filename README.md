@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Campus Facility Complaint Management System
 
 Full Stack Development MT2 practical project.
@@ -54,3 +55,6 @@ Never upload `.env` or `node_modules`.
 
 ## Note
 The examination brief's project requirements are complaint-management APIs. Its evaluation table/final-submission paragraph contains inconsistent references to event registration/student registration; this implementation follows the detailed complaint-management requirements and endpoints.
+=======
+# fsd3-mt2
+>>>>>>> 1a9235e1d35d9af58aeb43c84797d4c2968d96e6
