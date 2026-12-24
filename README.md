@@ -4,7 +4,7 @@ Full Stack Development MT2 practical project.
 
 ## Live Demo
 
-https://fsd3-mt2-ail9.onrender.com/
+https://fsd3-mt2-frontend.onrender.com/
 
 ## Stack
 - React + Vite
